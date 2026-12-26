@@ -1,0 +1,48 @@
+User-agent: *
+Disallow: /area/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /area/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /area/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /area/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /area/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /area/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /area/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /area/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /area/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /area/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /area/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /area/
+
+Sitemap: https://garantiasolucoes.github.io/sitemap.xml
